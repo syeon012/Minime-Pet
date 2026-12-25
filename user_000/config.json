@@ -87,6 +87,15 @@
       "left": -5,
       "position": "absolute",
       "box-sizing": "border-box"
+    },
+    {
+      "name": "산타모자",
+      "file": "Christmas.png",
+      "width": 190,
+      "top": -43,
+      "left": -30,
+      "position": "absolute",
+      "box-sizing": "border-box"
     }
   ]
 }
